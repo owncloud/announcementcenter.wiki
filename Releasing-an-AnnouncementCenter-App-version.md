@@ -47,4 +47,6 @@
 
 8. Update changelog and download link in the appstore: https://apps.owncloud.com/content/show.php/Announcement+Center?content=173921
 
-9. Announce on twitter :mega:
+9. Ask Lukas for Approval/Official flag on the appstore
+
+10. Announce on twitter :mega:
