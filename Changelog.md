@@ -2,6 +2,8 @@
  * Releases: **1.1.2 (9.0.x)** and **1.0.3 (8.2.x)**
  * Changelog (all):
   + Use displayname in notification and when posting
+ * Changelog (1.1 only):
+  + Moved creation of activities and notifications to a background job for better posting performance
 
 **March 9th, 2016**
  * Releases: **1.1.1 (9.0.x)** and **1.0.2 (8.2.x)**
