@@ -1,9 +1,11 @@
 **:soon: Upcoming**
- * Releases: **1.1.2 (9.0.x)** and **1.0.3 (8.2.x)**
+ * Releases: **1.2.0 (9.1.x)**, **1.1.2 (9.0.x)** and **1.0.3 (8.2.x)**
  * Changelog (all):
   + Use displayname in notification and when posting
  * Changelog (1.1 only):
   + Moved creation of activities and notifications to a background job for better posting performance
+ * Changelog (1.2 only):
+  + Load more announcements on scrolling
 
 **March 9th, 2016**
  * Releases: **1.1.1 (9.0.x)** and **1.0.2 (8.2.x)**
