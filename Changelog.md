@@ -4,7 +4,6 @@
   + Use displayname in notification and when posting
  * Changelog (1.1 only):
   + Moved creation of activities and notifications to a background job for better posting performance
- * Changelog (1.2 only):
   + Load more announcements on scrolling
 
 **March 9th, 2016**
