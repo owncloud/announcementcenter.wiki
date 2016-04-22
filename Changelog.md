@@ -3,7 +3,7 @@
  * Changelog (all):
 
 **April 22nd, 2014**
- * Releases: **1.2.0 (9.1.x)**, **1.1.2 (9.0.x)** and **1.0.3 (8.2.x)**
+ * Releases: **1.1.2 (9.0.x)** and **1.0.3 (8.2.x)**
  * Changelog (all):
   + Use displayname in notification and when posting
  * Changelog (1.1 only):
